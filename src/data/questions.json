@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "What is React?",
+    "options": ["Library", "Framework", "Language", "Database"],
+    "answer": "Library"
+  },
+  {
+    "id": 2,
+    "question": "Which hook manages state?",
+    "options": ["useState", "useRouter", "useFetch", "useMemo"],
+    "answer": "useState"
+  },
+  {
+    "id": 3,
+    "question": "Redux is used for?",
+    "options": ["Styling", "Routing", "State Management", "Testing"],
+    "answer": "State Management"
+  },
+  {
+    "id": 4,
+    "question": "Which company developed React?",
+    "options": ["Google", "Facebook", "Microsoft", "Amazon"],
+    "answer": "Facebook"
+  },
+  {
+    "id": 5,
+    "question": "Which hook is used for side effects?",
+    "options": ["useState", "useEffect", "useMemo", "useRef"],
+    "answer": "useEffect"
+  },
+  {
+    "id": 6,
+    "question": "Which method is used to render React elements?",
+    "options": ["ReactDOM.render", "React.render", "renderDOM", "createRoot"],
+    "answer": "ReactDOM.render"
+  },
+  {
+    "id": 7,
+    "question": "What does JSX stand for?",
+    "options": [
+      "JavaScript XML",
+      "Java Syntax Extension",
+      "JSON XML",
+      "JavaScript Extension"
+    ],
+    "answer": "JavaScript XML"
+  },
+  {
+    "id": 8,
+    "question": "Which hook stores mutable values without re-render?",
+    "options": ["useState", "useEffect", "useRef", "useMemo"],
+    "answer": "useRef"
+  },
+  {
+    "id": 9,
+    "question": "Redux store holds?",
+    "options": ["Application state", "HTML", "CSS", "Database"],
+    "answer": "Application state"
+  },
+  {
+    "id": 10,
+    "question": "Which hook optimizes performance by memoizing values?",
+    "options": ["useMemo", "useEffect", "useState", "useReducer"],
+    "answer": "useMemo"
+  },
+  {
+    "id": 11,
+    "question": "Which library is used for routing in React?",
+    "options": [
+      "react-router-dom",
+      "redux-router",
+      "router-react",
+      "react-navigation"
+    ],
+    "answer": "react-router-dom"
+  },
+  {
+    "id": 12,
+    "question": "Which Redux tool simplifies store setup?",
+    "options": [
+      "Redux Toolkit",
+      "Redux Engine",
+      "Redux Store Creator",
+      "Redux Builder"
+    ],
+    "answer": "Redux Toolkit"
+  },
+  {
+    "id": 13,
+    "question": "Which lifecycle hook replaces componentDidMount in hooks?",
+    "options": ["useState", "useEffect", "useRef", "useReducer"],
+    "answer": "useEffect"
+  },
+  {
+    "id": 14,
+    "question": "Which hook is used for complex state logic?",
+    "options": ["useReducer", "useState", "useEffect", "useMemo"],
+    "answer": "useReducer"
+  },
+  {
+    "id": 15,
+    "question": "Which function connects React to Redux store?",
+    "options": ["connect", "linkStore", "bindStore", "attachStore"],
+    "answer": "connect"
+  }
+]
